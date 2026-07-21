@@ -1,3 +1,3 @@
 Testing my Linux skills:
 Testing my git skills:
-Testing for merge conflicts
+Master version of this line.
