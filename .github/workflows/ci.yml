@@ -12,3 +12,6 @@ jobs:
 
       - name: Print a message
         run: echo "CI pipeline running!"
+
+      - name: build image
+        run: docker build -t my-first-image .
