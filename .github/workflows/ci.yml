@@ -4,5 +4,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: print a message
+      - name: checkout code
+        uses: actions/checkout@v4
+
+      - name: List files
+        run: ls
+
+      - name: Print a message
         run: echo "CI pipeline running!"
